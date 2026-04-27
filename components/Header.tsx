@@ -52,6 +52,15 @@ export default function Header() {
 
         {/* Action Buttons */}
         <div className="flex items-center gap-3">
+          <a
+            href="https://dhansampatti-finance.vercel.app/login"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden sm:flex items-center gap-2 px-5 md:px-6 py-2 md:py-3 border-2 border-brand-purple text-brand-purple rounded-full font-bold text-sm md:text-base hover:bg-brand-purple hover:text-white transition-all shadow-sm hover:shadow-md transform hover:-translate-y-0.5 shrink-0"
+          >
+            Login
+          </a>
+
           <Link
             href="/contact"
             className="hidden sm:flex items-center gap-2 px-6 md:px-8 py-2 md:py-3 bg-brand-purple text-white rounded-full font-bold text-sm md:text-base hover:bg-gray-900 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5 group shrink-0"
@@ -80,9 +89,18 @@ export default function Header() {
             <Link href="#" className="py-2 border-b border-gray-50" onClick={() => setIsMenuOpen(false)}>Credit Cards</Link>
             <Link href="#" className="py-2 border-b border-gray-50" onClick={() => setIsMenuOpen(false)}>Insurance</Link>
             <Link href="#" className="py-2 border-b border-gray-50" onClick={() => setIsMenuOpen(false)}>Calculators</Link>
+            <a
+              href="https://dhansampatti-finance.vercel.app/login"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 w-full py-4 border-2 border-brand-purple text-brand-purple rounded-xl font-bold"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Login
+            </a>
             <Link
               href="/contact"
-              className="mt-4 flex items-center justify-center gap-2 w-full py-4 bg-brand-purple text-white rounded-xl shadow-lg"
+              className="mt-2 flex items-center justify-center gap-2 w-full py-4 bg-brand-purple text-white rounded-xl shadow-lg"
               onClick={() => setIsMenuOpen(false)}
             >
               Contact Now <ArrowRight size={18} />
